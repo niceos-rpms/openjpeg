@@ -1,0 +1,131 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:uclouvain:openjpeg:*:*:*:*:*:*:*:*",
+      "reason": "github uclouvain/openjpeg"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:openjpeg:openjpeg:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc",
+      "gcc-c++",
+      "jbigkit-devel",
+      "lcms2-devel",
+      "libjpeg-turbo-devel",
+      "liblerc-devel",
+      "libpng-devel",
+      "libtiff-devel",
+      "libwebp-devel",
+      "make",
+      "zlib-devel",
+      "zstd-devel"
+    ],
+    "Obsoletes": [
+      "openjpeg-libs < 1.5.1-39",
+      "openjpeg2 < 2.5.3-10",
+      "openjpeg2-devel < 2.5.3-10",
+      "openjpeg2-devel-docs < 2.5.3-10",
+      "openjpeg2-tools < 2.5.3-10"
+    ],
+    "Provides": [
+      "openjpeg-libs = 1.5.1-39",
+      "openjpeg2 = 2.5.4-1",
+      "openjpeg2-devel = 2.5.4-1",
+      "openjpeg2-devel-docs = 2.5.4-1",
+      "openjpeg2-tools = 2.5.4-1"
+    ],
+    "Requires": [
+      "openjpeg(x86-64) = 2.5.4-1",
+      "openjpeg-tools(x86-64) = 2.5.4-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/openjpeg@2.5.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "edf0a27fc9ea45ceb0f73973cf2aafcad7e45434b103cc51fdc32441e43ec37d",
+  "metadata_format": 2,
+  "package_dir": "openjpeg",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/openjpeg.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "openjpeg-2.5.4.tar.gz",
+        "gost12": "42dcf364a4e6966d49886c9ba3b743e6e3458aaa2d01a1b84987f67e71bc2a46",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "openjpeg-2.5.4.tar.gz",
+        "remote_url": "https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-2.5.4.tar.gz",
+        "sha256": "a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a",
+        "size": 2157028,
+        "token": "https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-2.5.4.tar.gz",
+        "wanted": "openjpeg-2.5.4.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.5.4-1",
+    "gost12": "59b52f3386a706effee2a9732fdebd7474e4f20d5e96c2ac99f8a9ebec3b1b74",
+    "license": "BSD-2-Clause AND MIT",
+    "name_tag": "openjpeg",
+    "preprocessed_sha256": "508b6d4c59c3cf929680e337cc32f3e9e7b10b1ee506f38b548f7e14342c1d08",
+    "release": "1",
+    "sha256": "9c7d6c57cff408cd16c7ace4e4eb6cf8af77508e7013a5bded564df656cbb102",
+    "summary": "JPEG 2000 codec library",
+    "url": "https://github.com/uclouvain/openjpeg",
+    "version": "2.5.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "uclouvain/openjpeg"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

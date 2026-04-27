@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/uclouvain/openjpeg"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND MIT"
+          }
+        }
+      ],
+      "name": "openjpeg",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openjpeg"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9c7d6c57cff408cd16c7ace4e4eb6cf8af77508e7013a5bded564df656cbb102"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "edf0a27fc9ea45ceb0f73973cf2aafcad7e45434b103cc51fdc32441e43ec37d"
+        }
+      ],
+      "purl": "pkg:rpm/openjpeg@2.5.4-1",
+      "type": "library",
+      "version": "2.5.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a"
+        }
+      ],
+      "name": "openjpeg-2.5.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-2.5.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openjpeg-2.5.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/uclouvain/openjpeg"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND MIT"
+          }
+        }
+      ],
+      "name": "openjpeg",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openjpeg"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9c7d6c57cff408cd16c7ace4e4eb6cf8af77508e7013a5bded564df656cbb102"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "edf0a27fc9ea45ceb0f73973cf2aafcad7e45434b103cc51fdc32441e43ec37d"
+        }
+      ],
+      "purl": "pkg:rpm/openjpeg@2.5.4-1",
+      "type": "library",
+      "version": "2.5.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

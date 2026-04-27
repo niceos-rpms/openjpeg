@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "openjpeg-2.5.4.tar.gz",
+      "gost12": "42dcf364a4e6966d49886c9ba3b743e6e3458aaa2d01a1b84987f67e71bc2a46",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "openjpeg-2.5.4.tar.gz",
+      "remote_url": "https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-2.5.4.tar.gz",
+      "sha256": "a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a",
+      "size": 2157028,
+      "token": "https://github.com/uclouvain/openjpeg/archive/v2.5.4/openjpeg-2.5.4.tar.gz",
+      "wanted": "openjpeg-2.5.4.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "openjpeg",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.5.4-1",
+    "name": "openjpeg",
+    "release": "1",
+    "version": "2.5.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "openjpeg.spec",
+    "gost12": "59b52f3386a706effee2a9732fdebd7474e4f20d5e96c2ac99f8a9ebec3b1b74",
+    "preprocessed_sha256": "508b6d4c59c3cf929680e337cc32f3e9e7b10b1ee506f38b548f7e14342c1d08",
+    "sha256": "9c7d6c57cff408cd16c7ace4e4eb6cf8af77508e7013a5bded564df656cbb102"
+  }
+}
